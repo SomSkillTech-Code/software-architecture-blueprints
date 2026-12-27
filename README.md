@@ -1,3 +1,5 @@
+![SomSkillTech 2026 Software Architecture Blueprints](./github-blueprints-banner.png)
+
 # SomSkillTech — 2026 Software Architecture Blueprints
 
 Open-source engineering checklists and reference architecture notes for custom software, enterprise systems, mobile apps, web portals, and vertical platforms — curated by [SomSkillTech](https://somskilltech.in/) (ISO 9001:2015 certified custom software company, 100% client source code ownership).
